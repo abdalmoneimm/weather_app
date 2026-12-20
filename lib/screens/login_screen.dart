@@ -74,7 +74,7 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.stretch,
                     children: <Widget>[
-                      const AppLogo(),
+                      const AppLogo(onDark: true),
                       const SizedBox(height: 22),
                       Container(
                         padding: const EdgeInsets.all(20),
