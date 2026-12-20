@@ -7,6 +7,7 @@ plugins {
 android {
     namespace = "com.example.weather_app"
     compileSdk = flutter.compileSdkVersion
+    ndkVersion = flutter.ndkVersion
 
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
